@@ -1,0 +1,794 @@
+{
+  "perangkat_daerah": [
+    {
+      "tag": "MENGUMUMKAN INFORMASI PUBLIK WAJIB BERKALA",
+      "items": [
+        {
+          "nama": "Profil Perangkat Daerah",
+          "pertanyaan": "Apakah Perangkat Daerah mengumumkan informasi profil yang meliputi: alamat lengkap kantor, ruang lingkup tugas, struktur organisasi, tugas dan fungsi setiap bidang/seksi, serta profil singkat kepala dinas/badan dan pejabat eselon III/IV?"
+        },
+        {
+          "nama": "LHKPN pejabat di lingkungan Perangkat Daerah",
+          "pertanyaan": "Apakah Perangkat Daerah mengumumkan LHKPN pejabat eselon III dan IV (kepala bidang, kepala seksi, kepala UPT) yang telah diverifikasi KPK, bukan hanya tautan ke situs KPK?"
+        },
+        {
+          "nama": "Program/kegiatan Perangkat Daerah Tahun 2026",
+          "pertanyaan": "Apakah diumumkan program dan kegiatan Perangkat Daerah tahun 2026 yang memuat: nama program/kegiatan, penanggung jawab, target (indikator kinerja), jadwal pelaksanaan, sumber anggaran (DAK, DPA, dll) dan besaran pagu? Contoh: untuk Dinas PU – program pembangunan jalan; untuk Dinas Kesehatan – program imunisasi."
+        },
+        {
+          "nama": "Program strategis prioritas daerah tahun 2026",
+          "pertanyaan": "Apakah Perangkat Daerah mengumumkan program strategis atau prioritas yang menjadi tanggung jawabnya, lengkap dengan besaran dan sumber anggaran serta satuan kerja pelaksana?"
+        },
+        {
+          "nama": "Agenda penting/kalender kegiatan",
+          "pertanyaan": "Apakah diumumkan agenda penting atau kalender kegiatan Perangkat Daerah tahun 2026 (misal: jadwal rapat koordinasi, jadwal layanan publik, jadwal sosialisasi)?"
+        },
+        {
+          "nama": "Informasi penerimaan calon pegawai",
+          "pertanyaan": "Apakah diumumkan informasi penerimaan CPNS, PPPK, atau tenaga kontrak yang menjadi kewenangan Perangkat Daerah (misal: penerimaan tenaga guru oleh Dinas Pendidikan, tenaga medis oleh Dinas Kesehatan)?"
+        },
+        {
+          "nama": "Ringkasan kinerja realisasi kegiatan tahun 2025",
+          "pertanyaan": "Apakah diumumkan informasi ringkasan kinerja atas program/kegiatan tahun 2025 berupa realisasi fisik dan keuangan beserta capaian indikator kinerja?"
+        },
+        {
+          "nama": "Laporan tahunan (LAKIP) Perangkat Daerah tahun 2025",
+          "pertanyaan": "Apakah dokumen Laporan Kinerja (LAKIP) atau Laporan Penyelenggaraan Pemerintahan Daerah (LPPD) tingkat Perangkat Daerah tahun 2025 diumumkan dan tersedia untuk diunduh?"
+        }
+      ]
+    },
+    {
+      "tag": "MENGUMUMKAN DOKUMEN INFORMASI",
+      "items": [
+        {
+          "nama": "Daftar Informasi Publik (DIP) Perangkat Daerah",
+          "pertanyaan": "Apakah Perangkat Daerah menyediakan Daftar Informasi Publik terbaru tahun 2026 yang ditetapkan sesuai format Perki 1/2021, minimal memuat klasifikasi informasi berkala, setiap saat, serta dikecualikan?"
+        },
+        {
+          "nama": "Daftar Informasi Online",
+          "pertanyaan": "Apakah tersedia Daftar Informasi Online yang memudahkan akses publik terhadap dokumen-dokumen elektronik (misal tautan langsung ke laporan keuangan, regulasi, data statistik sektoral)?"
+        },
+        {
+          "nama": "Dokumen keuangan tahun 2024-2026",
+          "pertanyaan": "Apakah tersedia dokumen elektronik keuangan Perangkat Daerah untuk periode 2024, 2025, dan 2026 (DPA, RKA, laporan realisasi anggaran, laporan aset, laporan arus kas jika ada)?"
+        },
+        {
+          "nama": "Dokumen program dan kegiatan tahun 2024-2026",
+          "pertanyaan": "Apakah tersedia dokumen perencanaan (Renja Perangkat Daerah, RKA) dan dokumen pelaporan (LKj, realisasi fisik) untuk tiga tahun terakhir?"
+        },
+        {
+          "nama": "Dokumen pengadaan barang/jasa (2 paket tertinggi)",
+          "pertanyaan": "Apakah Perangkat Daerah mengumumkan dokumen pengadaan untuk minimal 2 paket pekerjaan dengan pagu tertinggi yang selesai pemilihan atau selesai serah terima pada tahun 2025-2026, meliputi KAK, HPS, kontrak, BA serah terima?"
+        },
+        {
+          "nama": "Surat perjanjian dengan pihak ketiga",
+          "pertanyaan": "Apakah diumumkan surat perjanjian kerjasama Perangkat Daerah dengan pihak ketiga (misal: kerjasama dengan swasta, perguruan tinggi, atau LSM) beserta dokumen pendukung yang dinyatakan terbuka?"
+        },
+        {
+          "nama": "Dokumen peraturan/keputusan yang diterbitkan",
+          "pertanyaan": "Apakah tersedia dokumen masukan publik, risalah rapat, rancangan, dan peraturan/keputusan yang diterbitkan oleh Kepala Perangkat Daerah (misal: SK tentang standar pelayanan, petunjuk teknis)?"
+        },
+        {
+          "nama": "Dokumen organisasi, administrasi, kepegawaian",
+          "pertanyaan": "Apakah diumumkan pedoman pengelolaan organisasi (SOP, uraian tugas), serta profil lengkap pegawai (nama, jabatan, pangkat/golongan) di lingkungan Perangkat Daerah?"
+        },
+        {
+          "nama": "Surat menyurat pimpinan",
+          "pertanyaan": "Apakah tersedia contoh surat menyurat pimpinan Perangkat Daerah (Kepala Dinas/Badan) yang berkaitan dengan pelaksanaan tugas publik tahun 2025-2026, tanpa melanggar informasi dikecualikan?"
+        },
+        {
+          "nama": "Rencana strategis (Renstra) yang masih berlaku",
+          "pertanyaan": "Apakah dokumen Renstra Perangkat Daerah (periode 2021-2026 atau 2026-2031) diumumkan dan tersedia?"
+        }
+      ]
+    },
+    {
+      "tag": "PENGEMBANGAN WEBSITE",
+      "items": [
+        {
+          "nama": "Profil PPID Pelaksana pada website",
+          "pertanyaan": "Apakah website resmi Perangkat Daerah memuat profil PPID Pelaksana, antara lain: dasar pembentukan, visi dan misi PPID, struktur organisasi PPID, serta tugas dan tanggung jawab PPID Pelaksana?"
+        },
+        {
+          "nama": "SOP layanan informasi publik",
+          "pertanyaan": "Apakah website menyediakan dan mengumumkan SOP Permintaan Informasi Publik, SOP Penanganan Keberatan, SOP Penetapan dan Pemutakhiran DIP, SOP Pengujian Konsekuensi, serta SOP Pendokumentasian Informasi Publik?"
+        },
+        {
+          "nama": "Menu Informasi Berkala dan Informasi Setiap Saat",
+          "pertanyaan": "Apakah website memiliki menu khusus yang berisi jenis-jenis Informasi Berkala (profil, keuangan, program, dll) dan Informasi Tersedia Setiap Saat (peraturan, prosedur layanan, data statistik, dll)?"
+        },
+        {
+          "nama": "Layanan permohonan informasi online",
+          "pertanyaan": "Apakah website menyediakan formulir permohonan informasi secara online (bukan hanya unduhan PDF) dan layanan pengajuan keberatan online? Contoh: melalui aplikasi \"PPID Online\" atau tautan ke PPID Menyala Kabupaten Bekasi."
+        },
+        {
+          "nama": "Keterhubungan dengan PPID Utama",
+          "pertanyaan": "Apakah website Perangkat Daerah menyediakan tautan/akses langsung ke website PPID Utama Kabupaten Bekasi dan aplikasi SPBE terkait?"
+        },
+        {
+          "nama": "Aplikasi SPBE dan mobile",
+          "pertanyaan": "Apakah Perangkat Daerah mengembangkan atau memanfaatkan aplikasi SPBE (Sistem Pemerintahan Berbasis Elektronik) yang mendukung keterbukaan informasi, misal aplikasi perizinan online, dashboard realisasi anggaran, atau layanan pengaduan?"
+        },
+        {
+          "nama": "Audio visual/papan informasi elektronik",
+          "pertanyaan": "Apakah Perangkat Daerah menyediakan audio visual (TV informasi, papan elektronik, videotron) yang menayangkan informasi publik seperti jadwal layanan, realisasi program, atau pengumuman penting?"
+        },
+        {
+          "nama": "Media sosial aktif",
+          "pertanyaan": "Apakah akun media sosial resmi Perangkat Daerah (Instagram, Facebook, Twitter, TikTok) aktif menyampaikan informasi publik, terutama terkait program strategis, realisasi keuangan, capaian kinerja, dan pengumuman layanan? Sebutkan contoh unggahan dalam 3 bulan terakhir."
+        }
+      ]
+    },
+    {
+      "tag": "PENGADAAN BARANG DAN JASA",
+      "items": [
+        {
+          "nama": "Rencana Umum Pengadaan (RUP) Tahun 2026",
+          "pertanyaan": "Apakah Perangkat Daerah mengumumkan RUP tahun 2026 melalui SIRUP atau aplikasi sejenis? Tunjukkan bukti tautan atau tangkapan layar."
+        },
+        {
+          "nama": "Dua paket dengan pagu tertinggi dalam RUP",
+          "pertanyaan": "Sebutkan 2 (dua) paket pengadaan barang/jasa dengan pagu tertinggi yang direncanakan oleh Perangkat Daerah tahun 2026, lengkap dengan nama paket, nilai pagu, dan metode pengadaan."
+        },
+        {
+          "nama": "Pelelangan dalam LPSE tahun 2026",
+          "pertanyaan": "Sebutkan 2 (dua) paket pekerjaan yang dilelang melalui LPSE Kabupaten Bekasi pada tahun 2026, mencakup nama paket dan nilai pagu."
+        },
+        {
+          "nama": "Dokumen tahap pemilihan (paket selesai lelang 2025-2026)",
+          "pertanyaan": "Untuk 2 paket pekerjaan dengan pagu tertinggi yang telah selesai proses pemilihan (lelang/non lelang), apakah diumumkan dokumen: Kerangka Acuan Kerja (KAK), HPS, Spesifikasi Teknis, Rancangan Kontrak, Lembar Data Kualifikasi, Daftar Kuantitas dan Harga, Jadwal dan Lokasi, Gambar Rancangan (jika ada), Berita Acara Penetapan Penyedia, Surat Penunjukan Penyedia Barang/Jasa (SPPBJ)?"
+        },
+        {
+          "nama": "Dokumen tahap pelaksanaan (paket selesai serah terima)",
+          "pertanyaan": "Untuk 2 paket yang telah selesai pelaksanaan dan serah terima pekerjaan tahun 2025-2026, apakah diumumkan dokumen: Kontrak yang ditandatangani, Ringkasan Kontrak (para pihak, nilai, waktu, sumber dana), Surat Perintah Mulai Kerja (SPMK), Surat Jaminan Pelaksanaan, Surat Jaminan Uang Muka, Surat Jaminan Pemeliharaan, Surat Tagihan, Surat Perintah Membayar (SPM), Laporan Pelaksanaan Pekerjaan, Laporan Penyelesaian Pekerjaan, Berita Acara Pemeriksaan Hasil Pekerjaan?"
+        },
+        {
+          "nama": "Dokumen lingkungan (AMDAL/UKL-UPL)",
+          "pertanyaan": "Apabila paket pekerjaan (misal: konstruksi yang berdampak lingkungan) mewajibkan dokumen AMDAL/UKL-UPL, apakah dokumen tersebut diumumkan? Jika tidak dipersyaratkan, nyatakan \"TIDAK RELEVAN\"."
+        },
+        {
+          "nama": "Dokumen sanggah dan sanggah banding",
+          "pertanyaan": "Apabila terdapat proses sanggah dari penyedia, apakah Berita Acara Sanggah dan Sanggah Banding diumumkan? Jika tidak ada, tulis \"TIDAK ADA\"."
+        }
+      ]
+    },
+    {
+      "tag": "KELEMBAGAAN",
+      "items": [
+        {
+          "nama": "SK Penetapan PPID Pelaksana",
+          "pertanyaan": "Apakah tersedia Surat Keputusan Kepala Perangkat Daerah yang menetapkan PPID Pelaksana beserta petugas pelayanan informasi di lingkungan Perangkat Daerah (minimal terbit tahun 2025 atau 2026)?"
+        },
+        {
+          "nama": "Arah kebijakan pelayanan informasi publik",
+          "pertanyaan": "Apakah Perangkat Daerah menetapkan arah kebijakan pelayanan informasi publik yang terdokumentasi (misal dalam bentuk surat edaran, pedoman internal, atau SOP yang disahkan)?"
+        },
+        {
+          "nama": "Strategi pembinaan, evaluasi, dan monitoring",
+          "pertanyaan": "Apakah PPID Pelaksana Perangkat Daerah menetapkan strategi dan metode pembinaan, pengawasan, evaluasi, dan monitoring terhadap petugas pelayanan informasi di UPT atau unit pelaksana teknis di bawahnya?"
+        },
+        {
+          "nama": "Bimbingan teknis/pelatihan",
+          "pertanyaan": "Apakah Perangkat Daerah menyelenggarakan atau mengikutsertakan pengelola PPID dalam bimbingan teknis, sosialisasi, atau pelatihan keterbukaan informasi publik minimal 1 kali dalam tahun 2026? Sertakan dokumentasi (foto, undangan, sertifikat)."
+        },
+        {
+          "nama": "Konsolidasi pelaporan",
+          "pertanyaan": "Apakah PPID Pelaksana melakukan konsolidasi pelaporan pelayanan informasi dari UPT/UPTD dan menyampaikan laporan secara berkala kepada PPID Utama Kabupaten Bekasi?"
+        },
+        {
+          "nama": "Koordinasi pendokumentasian",
+          "pertanyaan": "Apakah Perangkat Daerah mengkoordinasikan pengumpulan dokumen informasi publik dari seluruh bidang/seksi/UPT untuk disimpan dan dipelihara dalam sistem pendokumentasian?"
+        },
+        {
+          "nama": "Dukungan anggaran",
+          "pertanyaan": "Apakah Perangkat Daerah mengalokasikan anggaran untuk kegiatan PPID, yang mencakup: rapat koordinasi, peningkatan kapasitas (bimtek), pengembangan fasilitas layanan informasi (termasuk meja dan ruang layanan), serta fasilitasi bagi penyandang disabilitas?"
+        },
+        {
+          "nama": "Sarana prasarana layanan informasi",
+          "pertanyaan": "Apakah tersedia meja layanan informasi, ruang khusus (help desk), papan informasi fisik, dan fasilitas pendukung lainnya di kantor Perangkat Daerah?"
+        },
+        {
+          "nama": "Fasilitas bagi penyandang disabilitas",
+          "pertanyaan": "Apakah layanan informasi publik yang disediakan Perangkat Daerah sudah ramah disabilitas (misal: akses website dengan pembaca layar, dokumen braille, atau pendamping khusus)?"
+        },
+        {
+          "nama": "Informasi dikecualikan hasil uji konsekuensi",
+          "pertanyaan": "Apakah Perangkat Daerah memiliki dokumen hasil Uji Konsekuensi untuk informasi yang dikecualikan sesuai Perki 1/2021 (pasal 24-28), yang telah ditetapkan paling lambat 3 bulan setelah diterima?"
+        },
+        {
+          "nama": "Informasi terbuka dari mekanisme keberatan/sengketa",
+          "pertanyaan": "Apakah Perangkat Daerah pernah menerima permohonan keberatan atau sengketa informasi yang menghasilkan informasi dinyatakan terbuka? Jika ya, apakah informasi tersebut diumumkan sebagai informasi publik yang wajib tersedia?"
+        }
+      ]
+    }
+  ],
+  "kecamatan": [
+    {
+      "tag": "MENGUMUMKAN INFORMASI PUBLIK WAJIB BERKALA",
+      "items": [
+        {
+          "nama": "Profil Kecamatan",
+          "pertanyaan": "Apakah Kecamatan mengumumkan informasi profil yang meliputi: alamat lengkap kantor kecamatan, nomor telepon/email, ruang lingkup wilayah kerja (desa/kelurahan), tugas dan fungsi camat serta seksi-seksi, struktur organisasi, serta profil singkat camat dan kepala seksi?"
+        },
+        {
+          "nama": "LHKPN Camat dan pejabat struktural",
+          "pertanyaan": "Apakah Kecamatan mengumumkan LHKPN Camat dan pejabat eselon IV (sekretaris camat, kepala seksi) yang telah diperiksa dan diverifikasi KPK? (bukan hanya link ke situs KPK, tetapi dokumen asli atau salinan yang telah diredaksi sesuai ketentuan)"
+        },
+        {
+          "nama": "Program/kegiatan Kecamatan Tahun 2026",
+          "pertanyaan": "Apakah diumumkan program/kegiatan Kecamatan tahun 2026, minimal meliputi: nama program/kegiatan (misal: pelayanan administrasi terpadu, pembinaan desa/kelurahan, penanganan bencana, pemberdayaan masyarakat), penanggung jawab, target (jumlah penerima layanan, cakupan wilayah), jadwal pelaksanaan, sumber dan besaran anggaran?"
+        },
+        {
+          "nama": "Program strategis/prioritas Kecamatan",
+          "pertanyaan": "Apakah diumumkan program strategis atau prioritas Kecamatan tahun 2026 (misal: penurunan stunting, pencegahan kekerasan, pengentasan kemiskinan ekstrem) beserta satuan kerja pelaksana, target, dan anggaran?"
+        },
+        {
+          "nama": "Agenda penting/kalender kegiatan Kecamatan",
+          "pertanyaan": "Apakah diumumkan agenda penting atau kalender kegiatan kecamatan tahun 2026, misal: jadwal pelayanan keliling, jadwal rapat koordinasi dengan lurah/kades, jadwal sosialisasi peraturan, jadwal posyandu terintegrasi?"
+        },
+        {
+          "nama": "Informasi penerimaan calon pegawai",
+          "pertanyaan": "Apakah diumumkan informasi penerimaan calon pegawai (CPNS, PPPK, tenaga kontrak, atau sukarelawan) yang menjadi kewenangan kecamatan (misal: penerimaan tenaga kebersihan, petugas keamanan, atau tenaga administrasi)?"
+        },
+        {
+          "nama": "Ringkasan kinerja realisasi kegiatan Tahun 2025",
+          "pertanyaan": "Apakah diumumkan informasi ringkasan kinerja atas program/kegiatan kecamatan tahun 2025, berupa realisasi fisik (capaian target) dan realisasi keuangan (penyerapan anggaran), serta capaian indikator kinerja utama?"
+        },
+        {
+          "nama": "Laporan tahunan (LAKIP) Kecamatan tahun 2025",
+          "pertanyaan": "Apakah dokumen Laporan Kinerja (LAKIP) Kecamatan tahun 2025 tersedia dan diumumkan, yang memuat pencapaian sasaran strategis, realisasi program, serta evaluasi kinerja?"
+        }
+      ]
+    },
+    {
+      "tag": "MENGUMUMKAN DOKUMEN INFORMASI",
+      "items": [
+        {
+          "nama": "Daftar Informasi Publik (DIP) Kecamatan",
+          "pertanyaan": "Apakah Kecamatan menyediakan Daftar Informasi Publik terbaru tahun 2026 yang telah ditetapkan sesuai format Perki 1/2021, yang memuat klasifikasi informasi berkala, setiap saat, serta informasi dikecualikan (jika ada)?"
+        },
+        {
+          "nama": "Daftar Informasi Online",
+          "pertanyaan": "Apakah tersedia Daftar Informasi Online (misal melalui website kecamatan atau media sosial) yang memuat akses dokumen elektronik seperti formulir layanan, jadwal pelayanan, laporan keuangan, dan peraturan camat?"
+        },
+        {
+          "nama": "Dokumen keuangan Kecamatan tahun 2024-2026",
+          "pertanyaan": "Apakah tersedia dokumen elektronik keuangan kecamatan untuk tahun 2024, 2025, dan 2026 (DPA, RKA, laporan realisasi anggaran, laporan aset, daftar inventaris)?"
+        },
+        {
+          "nama": "Dokumen program dan kegiatan tahun 2024-2026",
+          "pertanyaan": "Apakah tersedia dokumen perencanaan (Renja Kecamatan, RKA) dan dokumen pelaporan (LKj, laporan realisasi fisik) untuk periode tiga tahun terakhir?"
+        },
+        {
+          "nama": "Dokumen pengadaan barang/jasa (2 paket tertinggi)",
+          "pertanyaan": "Apakah Kecamatan mengumumkan dokumen pengadaan untuk minimal 2 paket pekerjaan dengan pagu tertinggi yang selesai pemilihan atau selesai serah terima pada tahun 2025-2026, mencakup: KAK, HPS, kontrak, BA serah terima, dan laporan hasil?"
+        },
+        {
+          "nama": "Surat perjanjian dengan pihak ketiga",
+          "pertanyaan": "Apakah diumumkan surat perjanjian kerjasama Kecamatan dengan pihak ketiga (misal: kerjasama dengan swasta untuk program pemberdayaan, MOU dengan kepolisian/ kodim untuk keamanan) beserta dokumen pendukung yang dinyatakan terbuka?"
+        },
+        {
+          "nama": "Dokumen peraturan/keputusan Camat",
+          "pertanyaan": "Apakah tersedia dokumen masukan publik, risalah rapat, rancangan, dan peraturan/keputusan yang diterbitkan Camat (misal: SK tentang pembentukan tim pelayanan publik, petunjuk teknis pelayanan adminduk, surat edaran tentang keamanan)?"
+        },
+        {
+          "nama": "Dokumen organisasi, administrasi, kepegawaian",
+          "pertanyaan": "Apakah diumumkan pedoman pengelolaan organisasi (SOP pelayanan kecamatan, uraian tugas), serta profil lengkap pegawai (nama, jabatan, pangkat/golongan) di lingkungan kecamatan?"
+        },
+        {
+          "nama": "Surat menyurat pimpinan kecamatan",
+          "pertanyaan": "Apakah tersedia contoh surat menyurat Camat atau Sekcam dalam rangka pelaksanaan tugas publik tahun 2025-2026, seperti surat rekomendasi, surat keterangan, atau surat penugasan (tanpa melanggar informasi dikecualikan)?"
+        },
+        {
+          "nama": "Rencana strategis (Renstra) Kecamatan",
+          "pertanyaan": "Apakah dokumen Renstra Kecamatan (periode 2021-2026 atau 2026-2031) tersedia dan diumumkan?"
+        }
+      ]
+    },
+    {
+      "tag": "PENGEMBANGAN WEBSITE",
+      "items": [
+        {
+          "nama": "Profil PPID Pelaksana Kecamatan pada website",
+          "pertanyaan": "Apakah website resmi Kecamatan (atau halaman kecamatan pada website Kabupaten) memuat profil PPID Pelaksana, meliputi: dasar pembentukan PPID kecamatan, visi-misi PPID, struktur organisasi PPID, serta tugas dan tanggung jawab PPID Pelaksana (Camat dan petugas informasi)?"
+        },
+        {
+          "nama": "SOP layanan informasi publik",
+          "pertanyaan": "Apakah website menyediakan dan mengumumkan SOP Permintaan Informasi Publik, SOP Penanganan Keberatan, SOP Penetapan dan Pemutakhiran DIP, SOP Pengujian Konsekuensi, serta SOP Pendokumentasian Informasi Publik untuk tingkat kecamatan?"
+        },
+        {
+          "nama": "Menu Informasi Berkala dan Informasi Setiap Saat",
+          "pertanyaan": "Apakah website memiliki menu khusus yang berisi jenis-jenis Informasi Berkala (profil kecamatan, keuangan, program) dan Informasi Tersedia Setiap Saat (prosedur layanan KTP/KK, persyaratan surat domisili, peraturan camat, data statistik desa/kelurahan)?"
+        },
+        {
+          "nama": "Layanan permohonan informasi online",
+          "pertanyaan": "Apakah website kecamatan menyediakan formulir permohonan informasi secara online (bukan hanya unduhan PDF) dan layanan pengajuan keberatan online? Bisa melalui tautan ke aplikasi PPID Menyala Kabupaten Bekasi atau sistem sendiri."
+        },
+        {
+          "nama": "Keterhubungan dengan PPID Utama",
+          "pertanyaan": "Apakah website kecamatan menyediakan tautan/akses ke website PPID Utama Kabupaten Bekasi dan aplikasi SPBE terkait (misal: layanan adminduk online, pengaduan masyarakat)?"
+        },
+        {
+          "nama": "Aplikasi SPBE dan mobile",
+          "pertanyaan": "Apakah Kecamatan mengembangkan atau memanfaatkan aplikasi SPBE (Sistem Pemerintahan Berbasis Elektronik) yang mendukung keterbukaan informasi, misal: aplikasi pelayanan surat online, dashboard realisasi pembangunan desa, atau aplikasi pengaduan warga?"
+        },
+        {
+          "nama": "Audio visual/papan informasi elektronik",
+          "pertanyaan": "Apakah Kecamatan menyediakan audio visual (TV informasi, papan elektronik, videotron) yang menayangkan informasi publik seperti jadwal layanan, realisasi program, atau pengumuman penting di kantor kecamatan?"
+        },
+        {
+          "nama": "Media sosial aktif",
+          "pertanyaan": "Apakah akun media sosial resmi Kecamatan (Instagram, Facebook, Twitter, atau TikTok) aktif menyampaikan informasi publik, terutama terkait jadwal pelayanan keliling, sosialisasi program, himbauan keamanan, dan capaian kinerja? Sebutkan contoh unggahan dalam 3 bulan terakhir."
+        }
+      ]
+    },
+    {
+      "tag": "PENGADAAN BARANG DAN JASA",
+      "items": [
+        {
+          "nama": "Rencana Umum Pengadaan (RUP) Tahun 2026",
+          "pertanyaan": "Apakah Kecamatan mengumumkan RUP tahun 2026 melalui SIRUP atau aplikasi sejenis? Tunjukkan bukti tautan atau tangkapan layar."
+        },
+        {
+          "nama": "Dua paket dengan pagu tertinggi dalam RUP",
+          "pertanyaan": "Sebutkan 2 (dua) paket pengadaan barang/jasa dengan pagu tertinggi yang direncanakan oleh Kecamatan tahun 2026, lengkap dengan nama paket, nilai pagu, dan metode pengadaan. Contoh: paket pemeliharaan sarana kantor, pengadaan meubelair, jasa kebersihan, atau kegiatan pemberdayaan masyarakat."
+        },
+        {
+          "nama": "Pelelangan dalam LPSE tahun 2026",
+          "pertanyaan": "Sebutkan 2 (dua) paket pekerjaan yang dilelang melalui LPSE Kabupaten Bekasi pada tahun 2026 (jika ada), mencakup nama paket dan nilai pagu. Jika tidak ada, tulis \"TIDAK ADA LELANG\"."
+        },
+        {
+          "nama": "Dokumen tahap pemilihan (paket selesai lelang 2025-2026)",
+          "pertanyaan": "Untuk 2 paket pekerjaan dengan pagu tertinggi yang telah selesai proses pemilihan (lelang/non lelang), apakah diumumkan dokumen: Kerangka Acuan Kerja (KAK), HPS, Spesifikasi Teknis (jika ada), Rancangan Kontrak, Lembar Data Kualifikasi, Daftar Kuantitas dan Harga, Jadwal dan Lokasi, Berita Acara Penetapan Penyedia, Surat Penunjukan Penyedia Barang/Jasa (SPPBJ)?"
+        },
+        {
+          "nama": "Dokumen tahap pelaksanaan (paket selesai serah terima)",
+          "pertanyaan": "Untuk 2 paket yang telah selesai pelaksanaan dan serah terima pekerjaan tahun 2025-2026, apakah diumumkan dokumen: Kontrak yang ditandatangani, Ringkasan Kontrak (para pihak, nilai, waktu, sumber dana), Surat Perintah Mulai Kerja (SPMK), Surat Jaminan Pelaksanaan (jika diperlukan), Surat Tagihan, Surat Perintah Membayar (SPM), Laporan Pelaksanaan Pekerjaan, Laporan Penyelesaian Pekerjaan, Berita Acara Pemeriksaan Hasil Pekerjaan?"
+        },
+        {
+          "nama": "Dokumen lingkungan (AMDAL/UKL-UPL)",
+          "pertanyaan": "Apakah paket pekerjaan kecamatan mewajibkan dokumen lingkungan? (Biasanya untuk konstruksi kecil tidak wajib, namun tanyakan: jika ada pembangunan fisik yang berdampak lingkungan, apakah dokumen AMDAL/UKL-UPL diumumkan? Jika tidak dipersyaratkan, nyatakan \"TIDAK RELEVAN\".)"
+        },
+        {
+          "nama": "Dokumen sanggah dan sanggah banding",
+          "pertanyaan": "Apabila terdapat proses sanggah dari penyedia, apakah Berita Acara Sanggah dan Sanggah Banding diumumkan? Jika tidak ada, tulis \"TIDAK ADA\"."
+        }
+      ]
+    },
+    {
+      "tag": "KELEMBAGAAN",
+      "items": [
+        {
+          "nama": "SK Penetapan PPID Pelaksana Kecamatan",
+          "pertanyaan": "Apakah tersedia Surat Keputusan Camat yang menetapkan PPID Pelaksana di lingkungan Kecamatan beserta petugas pelayanan informasi (pengelola informasi dan dokumentasi) – minimal terbit tahun 2025 atau 2026?"
+        },
+        {
+          "nama": "Arah kebijakan pelayanan informasi publik",
+          "pertanyaan": "Apakah Kecamatan menetapkan arah kebijakan pelayanan informasi publik yang terdokumentasi (misal: surat edaran camat, pedoman internal, atau SOP yang disahkan) tentang komitmen keterbukaan informasi?"
+        },
+        {
+          "nama": "Strategi pembinaan, evaluasi, dan monitoring",
+          "pertanyaan": "Apakah PPID Pelaksana Kecamatan menetapkan strategi pembinaan, pengawasan, evaluasi, dan monitoring terhadap petugas pelayanan informasi di tingkat kelurahan/desa yang berada dalam wilayah kecamatan?"
+        },
+        {
+          "nama": "Bimbingan teknis/pelatihan",
+          "pertanyaan": "Apakah Kecamatan menyelenggarakan atau mengikutsertakan pengelola PPID (termasuk staf kelurahan/desa) dalam bimbingan teknis, sosialisasi, atau pelatihan keterbukaan informasi publik minimal 1 kali dalam tahun 2026? Sertakan dokumentasi (foto, undangan, sertifikat)."
+        },
+        {
+          "nama": "Konsolidasi pelaporan",
+          "pertanyaan": "Apakah PPID Pelaksana Kecamatan melakukan konsolidasi pelaporan pelayanan informasi dari kelurahan/desa di wilayahnya dan menyampaikan laporan secara berkala kepada PPID Utama Kabupaten Bekasi?"
+        },
+        {
+          "nama": "Koordinasi pendokumentasian",
+          "pertanyaan": "Apakah Kecamatan mengkoordinasikan pengumpulan dokumen informasi publik dari setiap seksi dan dari desa/kelurahan binaan untuk disimpan, dipelihara, dan disediakan dalam sistem pendokumentasian?"
+        },
+        {
+          "nama": "Dukungan anggaran",
+          "pertanyaan": "Apakah Kecamatan mengalokasikan anggaran untuk kegiatan PPID, yang mencakup: rapat koordinasi, peningkatan kapasitas (bimtek), pengembangan fasilitas layanan informasi (meja informasi, papan pengumuman), serta fasilitasi bagi penyandang disabilitas? Sebutkan rincian anggaran (postur dan pagu)."
+        },
+        {
+          "nama": "Sarana prasarana layanan informasi",
+          "pertanyaan": "Apakah tersedia meja layanan informasi/helpdesk, ruang khusus pelayanan informasi, papan informasi fisik (mading, spanduk), komputer, dan printer di kantor kecamatan untuk mendukung pelayanan informasi publik?"
+        },
+        {
+          "nama": "Fasilitas bagi penyandang disabilitas",
+          "pertanyaan": "Apakah layanan informasi publik di kecamatan sudah ramah disabilitas (misal: akses kursi roda, tulisan braille pada papan informasi, atau petugas yang terlatih melayani difabel)?"
+        },
+        {
+          "nama": "Informasi dikecualikan hasil uji konsekuensi",
+          "pertanyaan": "Apakah Kecamatan memiliki dokumen hasil Uji Konsekuensi untuk informasi yang dikecualikan sesuai Perki 1/2021 (pasal 24-28) – misal: data keamanan tertentu, rahasia jabatan, atau informasi yang dapat mengganggu ketertiban umum? Jika tidak ada informasi dikecualikan, tulis \"TIDAK MEMILIKI INFORMASI DIKECUALIKAN\"."
+        },
+        {
+          "nama": "Informasi terbuka dari mekanisme keberatan/sengketa",
+          "pertanyaan": "Apakah Kecamatan pernah menerima permohonan keberatan atau sengketa informasi yang menghasilkan informasi dinyatakan terbuka? Jika ya, apakah informasi tersebut diumumkan sebagai informasi publik yang wajib tersedia? Jika tidak pernah, tulis \"TIDAK PERNAH\"."
+        }
+      ]
+    }
+  ],
+  "kelurahan": [
+    {
+      "tag": "MENGUMUMKAN INFORMASI PUBLIK WAJIB BERKALA",
+      "items": [
+        {
+          "nama": "Profil Kelurahan",
+          "pertanyaan": "Apakah Kelurahan mengumumkan informasi profil yang meliputi: alamat lengkap kantor kelurahan, nomor telepon/email, wilayah kerja (lingkungan/RW/RT), tugas dan fungsi lurah serta seksi-seksi, struktur organisasi kelurahan, serta profil singkat lurah dan kepala seksi?"
+        },
+        {
+          "nama": "LHKPN Lurah dan pejabat struktural",
+          "pertanyaan": "Apakah Kelurahan mengumumkan LHKPN Lurah dan pejabat eselon IV (sekretaris lurah, kepala seksi) yang telah diverifikasi KPK? (bukan hanya link ke situs KPK, tetapi dokumen asli atau salinan yang telah diredaksi sesuai ketentuan)"
+        },
+        {
+          "nama": "Program/kegiatan Kelurahan Tahun 2026",
+          "pertanyaan": "Apakah diumumkan program/kegiatan Kelurahan tahun 2026, minimal meliputi: nama program/kegiatan (misal: pelayanan administrasi terpadu, pemberdayaan PKK, posyandu, kerja bakti, penanganan bencana), penanggung jawab, target (jumlah warga, cakupan RW), jadwal pelaksanaan, sumber dan besaran anggaran (jika ada)?"
+        },
+        {
+          "nama": "Program strategis/prioritas Kelurahan",
+          "pertanyaan": "Apakah diumumkan program strategis atau prioritas Kelurahan tahun 2026 (misal: penurunan stunting, pencegahan kekerasan anak, pengelolaan sampah, penanganan kemiskinan) beserta pelaksana, target, dan anggaran?"
+        },
+        {
+          "nama": "Agenda penting/kalender kegiatan Kelurahan",
+          "pertanyaan": "Apakah diumumkan agenda penting atau kalender kegiatan kelurahan tahun 2026, misal: jadwal pelayanan keliling (jemput bola), jadwal rapat warga, jadwal posyandu, jadwal sosialisasi, jadwal kerja bakti?"
+        },
+        {
+          "nama": "Informasi penerimaan calon pegawai/relawan",
+          "pertanyaan": "Apakah diumumkan informasi penerimaan tenaga kontrak, relawan, atau petugas (misal: petugas keamanan lingkungan, tenaga kebersihan, kader PKK) yang menjadi kewenangan kelurahan?"
+        },
+        {
+          "nama": "Ringkasan kinerja realisasi kegiatan Tahun 2025",
+          "pertanyaan": "Apakah diumumkan informasi ringkasan kinerja atas program/kegiatan kelurahan tahun 2025, berupa realisasi fisik (capaian target) dan realisasi keuangan (penyerapan anggaran) serta capaian indikator kinerja?"
+        },
+        {
+          "nama": "Laporan tahunan (LAKIP) Kelurahan tahun 2025",
+          "pertanyaan": "Apakah dokumen Laporan Kinerja (LAKIP) Kelurahan tahun 2025 tersedia dan diumumkan, yang memuat pencapaian sasaran, realisasi program, serta evaluasi kinerja?"
+        }
+      ]
+    },
+    {
+      "tag": "MENGUMUMKAN DOKUMEN INFORMASI",
+      "items": [
+        {
+          "nama": "Daftar Informasi Publik (DIP) Kelurahan",
+          "pertanyaan": "Apakah Kelurahan menyediakan Daftar Informasi Publik terbaru tahun 2026 yang ditetapkan sesuai format Perki 1/2021, memuat klasifikasi informasi berkala, setiap saat, serta informasi dikecualikan (jika ada)?"
+        },
+        {
+          "nama": "Daftar Informasi Online",
+          "pertanyaan": "Apakah tersedia Daftar Informasi Online (misal melalui website kelurahan, media sosial, atau papan informasi digital) yang memuat akses dokumen elektronik seperti formulir layanan, jadwal pelayanan, laporan keuangan, dan peraturan lurah?"
+        },
+        {
+          "nama": "Dokumen keuangan Kelurahan tahun 2024-2026",
+          "pertanyaan": "Apakah tersedia dokumen elektronik keuangan kelurahan untuk tahun 2024, 2025, dan 2026 (DPA, RKA, laporan realisasi anggaran, laporan aset, daftar inventaris)?"
+        },
+        {
+          "nama": "Dokumen program dan kegiatan tahun 2024-2026",
+          "pertanyaan": "Apakah tersedia dokumen perencanaan (Renja Kelurahan, RKA) dan dokumen pelaporan (LKj, laporan realisasi fisik) untuk periode tiga tahun terakhir?"
+        },
+        {
+          "nama": "Dokumen pengadaan barang/jasa (2 paket tertinggi)",
+          "pertanyaan": "Apakah Kelurahan mengumumkan dokumen pengadaan untuk minimal 2 paket pekerjaan dengan pagu tertinggi yang selesai pemilihan atau selesai serah terima pada tahun 2025-2026, mencakup: KAK, HPS, kontrak, BA serah terima, dan laporan hasil?"
+        },
+        {
+          "nama": "Surat perjanjian dengan pihak ketiga",
+          "pertanyaan": "Apakah diumumkan surat perjanjian kerjasama Kelurahan dengan pihak ketiga (misal: kerjasama dengan swasta untuk program kebersihan, MOU dengan kepolisian/ TNI untuk keamanan) beserta dokumen pendukung yang dinyatakan terbuka?"
+        },
+        {
+          "nama": "Dokumen peraturan/keputusan Lurah",
+          "pertanyaan": "Apakah tersedia dokumen masukan publik, risalah rapat, rancangan, dan peraturan/keputusan yang diterbitkan Lurah (misal: SK tentang pembentukan tim pelayanan publik, petunjuk teknis pelayanan surat, surat edaran tentang keamanan lingkungan)?"
+        },
+        {
+          "nama": "Dokumen organisasi, administrasi, kepegawaian",
+          "pertanyaan": "Apakah diumumkan pedoman pengelolaan organisasi (SOP pelayanan kelurahan, uraian tugas), serta profil lengkap pegawai (nama, jabatan, pangkat/golongan) di lingkungan kelurahan?"
+        },
+        {
+          "nama": "Surat menyurat pimpinan kelurahan",
+          "pertanyaan": "Apakah tersedia contoh surat menyurat Lurah atau Sekretaris Lurah dalam rangka pelaksanaan tugas publik tahun 2025-2026, seperti surat keterangan domisili, surat rekomendasi, atau surat penugasan (tanpa melanggar informasi dikecualikan)?"
+        },
+        {
+          "nama": "Rencana strategis (Renstra) Kelurahan",
+          "pertanyaan": "Apakah dokumen Renstra Kelurahan (periode 2021-2026 atau 2026-2031) tersedia dan diumumkan?"
+        }
+      ]
+    },
+    {
+      "tag": "PENGEMBANGAN WEBSITE",
+      "items": [
+        {
+          "nama": "Profil PPID Pelaksana Kelurahan pada website",
+          "pertanyaan": "Apakah website resmi Kelurahan (atau halaman kelurahan pada website Kabupaten/Kecamatan) memuat profil PPID Pelaksana, meliputi: dasar pembentukan PPID kelurahan, visi-misi PPID, struktur organisasi PPID, serta tugas dan tanggung jawab PPID Pelaksana (Lurah dan petugas informasi)?"
+        },
+        {
+          "nama": "SOP layanan informasi publik",
+          "pertanyaan": "Apakah website menyediakan dan mengumumkan SOP Permintaan Informasi Publik, SOP Penanganan Keberatan, SOP Penetapan dan Pemutakhiran DIP, SOP Pengujian Konsekuensi, serta SOP Pendokumentasian Informasi Publik untuk tingkat kelurahan?"
+        },
+        {
+          "nama": "Menu Informasi Berkala dan Informasi Setiap Saat",
+          "pertanyaan": "Apakah website memiliki menu khusus yang berisi jenis-jenis Informasi Berkala (profil kelurahan, keuangan, program) dan Informasi Tersedia Setiap Saat (prosedur layanan surat, persyaratan pembuatan KTP/KK, data statistik penduduk, peraturan lurah)?"
+        },
+        {
+          "nama": "Layanan permohonan informasi online",
+          "pertanyaan": "Apakah website kelurahan menyediakan formulir permohonan informasi secara online (bukan hanya unduhan PDF) dan layanan pengajuan keberatan online? Bisa melalui tautan ke aplikasi PPID Menyala Kabupaten Bekasi atau sistem sendiri."
+        },
+        {
+          "nama": "Keterhubungan dengan PPID Utama",
+          "pertanyaan": "Apakah website kelurahan menyediakan tautan/akses ke website PPID Utama Kabupaten Bekasi, PPID Kecamatan, dan aplikasi SPBE terkait (misal: layanan adminduk online, pengaduan masyarakat)?"
+        },
+        {
+          "nama": "Aplikasi SPBE dan mobile",
+          "pertanyaan": "Apakah Kelurahan mengembangkan atau memanfaatkan aplikasi SPBE (Sistem Pemerintahan Berbasis Elektronik) yang mendukung keterbukaan informasi, misal: aplikasi pelayanan surat online, dashboard data penduduk, atau aplikasi pengaduan warga?"
+        },
+        {
+          "nama": "Audio visual/papan informasi elektronik",
+          "pertanyaan": "Apakah Kelurahan menyediakan audio visual (TV informasi, papan elektronik, videotron) atau papan informasi digital yang menayangkan informasi publik seperti jadwal layanan, realisasi program, atau pengumuman penting di kantor kelurahan?"
+        },
+        {
+          "nama": "Media sosial aktif",
+          "pertanyaan": "Apakah akun media sosial resmi Kelurahan (Instagram, Facebook, Twitter, atau TikTok) aktif menyampaikan informasi publik, terutama terkait jadwal pelayanan, sosialisasi program, himbauan keamanan, dan capaian kinerja? Sebutkan contoh unggahan dalam 3 bulan terakhir."
+        }
+      ]
+    },
+    {
+      "tag": "PENGADAAN BARANG DAN JASA",
+      "items": [
+        {
+          "nama": "Rencana Umum Pengadaan (RUP) Tahun 2026",
+          "pertanyaan": "Apakah Kelurahan mengumumkan RUP tahun 2026 melalui SIRUP atau aplikasi sejenis? Tunjukkan bukti tautan atau tangkapan layar. Jika kelurahan tidak memiliki kewenangan pengadaan sendiri (dilimpahkan ke kecamatan), tulis \"TIDAK ADA RUP\"."
+        },
+        {
+          "nama": "Dua paket dengan pagu tertinggi dalam RUP",
+          "pertanyaan": "Sebutkan 2 (dua) paket pengadaan barang/jasa dengan pagu tertinggi yang direncanakan oleh Kelurahan tahun 2026 (jika ada), lengkap dengan nama paket, nilai pagu, dan metode pengadaan. Contoh: paket pemeliharaan kantor, pengadaan ATK, jasa kebersihan, atau kegiatan PKK. Jika tidak ada, tulis \"TIDAK ADA\"."
+        },
+        {
+          "nama": "Pelelangan dalam LPSE tahun 2026",
+          "pertanyaan": "Sebutkan 2 (dua) paket pekerjaan yang dilelang melalui LPSE Kabupaten Bekasi atas nama kelurahan (jika ada). Jika tidak ada, tulis \"TIDAK ADA LELANG\"."
+        },
+        {
+          "nama": "Dokumen tahap pemilihan (paket selesai lelang 2025-2026)",
+          "pertanyaan": "Untuk 2 paket pekerjaan dengan pagu tertinggi yang telah selesai proses pemilihan, apakah diumumkan dokumen: KAK, HPS, Rancangan Kontrak, Lembar Data Kualifikasi, Daftar Kuantitas dan Harga, Jadwal, Berita Acara Penetapan Penyedia, SPPBJ?"
+        },
+        {
+          "nama": "Dokumen tahap pelaksanaan (paket selesai serah terima)",
+          "pertanyaan": "Untuk 2 paket yang telah selesai pelaksanaan, apakah diumumkan: Kontrak, Ringkasan Kontrak, SPMK, Surat Jaminan (jika ada), Surat Tagihan, SPM, Laporan Pelaksanaan, Laporan Penyelesaian, BA Pemeriksaan Hasil Pekerjaan?"
+        },
+        {
+          "nama": "Dokumen lingkungan (AMDAL/UKL-UPL)",
+          "pertanyaan": "Apakah paket pekerjaan kelurahan mewajibkan dokumen lingkungan? (Biasanya tidak, kecuali proyek konstruksi besar. Jika tidak relevan, tulis \"TIDAK RELEVAN\".)"
+        },
+        {
+          "nama": "Dokumen sanggah dan sanggah banding",
+          "pertanyaan": "Apabila terdapat proses sanggah, apakah BA Sanggah dan Sanggah Banding diumumkan? Jika tidak ada, tulis \"TIDAK ADA\"."
+        }
+      ]
+    },
+    {
+      "tag": "KELEMBAGAAN",
+      "items": [
+        {
+          "nama": "SK Penetapan PPID Pelaksana Kelurahan",
+          "pertanyaan": "Apakah tersedia Surat Keputusan Lurah yang menetapkan PPID Pelaksana di lingkungan Kelurahan beserta petugas pelayanan informasi – minimal terbit tahun 2025 atau 2026?"
+        },
+        {
+          "nama": "Arah kebijakan pelayanan informasi publik",
+          "pertanyaan": "Apakah Kelurahan menetapkan arah kebijakan pelayanan informasi publik yang terdokumentasi (misal: surat edaran lurah, pedoman internal, atau SOP yang disahkan) tentang komitmen keterbukaan informasi?"
+        },
+        {
+          "nama": "Strategi pembinaan, evaluasi, dan monitoring",
+          "pertanyaan": "Apakah PPID Pelaksana Kelurahan menetapkan strategi pembinaan, pengawasan, evaluasi, dan monitoring terhadap petugas pelayanan informasi di lingkungan kelurahan (termasuk RT/RW)?"
+        },
+        {
+          "nama": "Bimbingan teknis/pelatihan",
+          "pertanyaan": "Apakah Kelurahan menyelenggarakan atau mengikutsertakan pengelola PPID (termasuk staf kelurahan dan kader) dalam bimbingan teknis, sosialisasi, atau pelatihan keterbukaan informasi publik minimal 1 kali dalam tahun 2026? Sertakan dokumentasi."
+        },
+        {
+          "nama": "Konsolidasi pelaporan",
+          "pertanyaan": "Apakah PPID Pelaksana Kelurahan melakukan konsolidasi pelaporan pelayanan informasi dan menyampaikan laporan secara berkala kepada PPID Kecamatan dan PPID Utama Kabupaten Bekasi?"
+        },
+        {
+          "nama": "Koordinasi pendokumentasian",
+          "pertanyaan": "Apakah Kelurahan mengkoordinasikan pengumpulan dokumen informasi publik dari setiap seksi dan dari lingkungan RW/RT untuk disimpan, dipelihara, dan disediakan dalam sistem pendokumentasian?"
+        },
+        {
+          "nama": "Dukungan anggaran",
+          "pertanyaan": "Apakah Kelurahan mengalokasikan anggaran untuk kegiatan PPID, yang mencakup: rapat koordinasi, peningkatan kapasitas (bimtek), pengembangan fasilitas layanan informasi (meja informasi, papan pengumuman), serta fasilitasi bagi penyandang disabilitas?"
+        },
+        {
+          "nama": "Sarana prasarana layanan informasi",
+          "pertanyaan": "Apakah tersedia meja layanan informasi/helpdesk, papan informasi fisik (mading, spanduk), komputer, dan printer di kantor kelurahan untuk mendukung pelayanan informasi publik?"
+        },
+        {
+          "nama": "Fasilitas bagi penyandang disabilitas",
+          "pertanyaan": "Apakah layanan informasi publik di kelurahan sudah ramah disabilitas (misal: akses kursi roda, tulisan braille, atau petugas terlatih)?"
+        },
+        {
+          "nama": "Informasi dikecualikan hasil uji konsekuensi",
+          "pertanyaan": "Apakah Kelurahan memiliki dokumen hasil Uji Konsekuensi untuk informasi yang dikecualikan? Jika tidak ada informasi dikecualikan, tulis \"TIDAK MEMILIKI INFORMASI DIKECUALIKAN\"."
+        },
+        {
+          "nama": "Informasi terbuka dari mekanisme keberatan/sengketa",
+          "pertanyaan": "Apakah Kelurahan pernah menerima permohonan keberatan atau sengketa informasi yang menghasilkan informasi dinyatakan terbuka? Jika ya, apakah informasi tersebut diumumkan? Jika tidak pernah, tulis \"TIDAK PERNAH\"."
+        }
+      ]
+    }
+  ],
+  "sekretariat_daerah": [
+    {
+      "tag": ": MENGUMUMKAN INFORMASI PUBLIK WAJIB BERKALA",
+      "items": [
+        {
+          "nama": "Profil Bagian pada Sekretariat Daerah",
+          "pertanyaan": "Apakah Bagian pada Sekretariat Daerah mengumumkan informasi profil yang meliputi: alamat lengkap kantor, ruang lingkup tugas, struktur organisasi, serta nama dan profil singkat kepala bagian?"
+        },
+        {
+          "nama": "LHKPN Pejabat di lingkungan Sekretariat Daerah",
+          "pertanyaan": "Apakah Bagian pada Sekretariat Daerah mengumumkan LHKPN pejabat eselon III dan IV di lingkungan kerjanya yang telah diverifikasi KPK (bukan hanya link ke situs KPK)?"
+        },
+        {
+          "nama": "Program/kegiatan Bagian Tahun 2026",
+          "pertanyaan": "Apakah diumumkan program/kegiatan Bagian pada Sekretariat Daerah tahun 2026 yang memuat nama program, penanggung jawab, target, jadwal, sumber dan besaran anggaran?"
+        },
+        {
+          "nama": "Agenda penting/kegiatan rutin Bagian",
+          "pertanyaan": "Apakah Bagian pada Sekretariat Daerah mengumumkan agenda penting atau kalender kegiatan tahun 2026 (misal rapat koordinasi, jadwal layanan administrasi)?"
+        },
+        {
+          "nama": "Informasi penerimaan pegawai di lingkungan Sekretariat Daerah",
+          "pertanyaan": "Apakah diumumkan informasi penerimaan calon pegawai (CPNS, PPPK, atau non-ASN) yang menjadi kewenangan Sekretariat Daerah?"
+        },
+        {
+          "nama": "Ringkasan kinerja Bagian tahun 2025",
+          "pertanyaan": "Apakah diumumkan ringkasan kinerja realisasi kegiatan dan capaian Bagian pada Sekretariat Daerah tahun 2025?"
+        },
+        {
+          "nama": "Laporan tahunan Sekretariat Daerah tahun 2025",
+          "pertanyaan": "Apakah dokumen Laporan Tahunan (LAKIP) Sekretariat Daerah tahun 2025 diumumkan dan tersedia?"
+        }
+      ]
+    },
+    {
+      "tag": "MENGUMUMKAN DOKUMEN INFORMASI",
+      "items": [
+        {
+          "nama": "Daftar Informasi Publik (DIP) Bagian",
+          "pertanyaan": "Apakah Bagian pada Sekretariat Daerah menyediakan Daftar Informasi Publik terbaru tahun 2026 sesuai format Perki 1/2021?"
+        },
+        {
+          "nama": "Dokumen keuangan Bagian tahun 2024-2026",
+          "pertanyaan": "Apakah tersedia dokumen elektronik terkait keuangan Bagian (DPA, RKA, laporan realisasi anggaran) untuk tahun 2024, 2025, dan 2026?"
+        },
+        {
+          "nama": "Dokumen program/kegiatan Bagian tahun 2024-2026",
+          "pertanyaan": "Apakah tersedia dokumen perencanaan (Renja, RKA) dan pelaporan (LKj) Bagian untuk periode 2024-2026?"
+        },
+        {
+          "nama": "Dokumen pengadaan barang/jasa di lingkungan Sekretariat Daerah",
+          "pertanyaan": "Apakah diumumkan dokumen pengadaan (KAK, HPS, kontrak, BA serah terima) untuk paket pekerjaan yang selesai tahun 2025-2026 (minimal 2 paket)?"
+        },
+        {
+          "nama": "Surat perjanjian dengan pihak ketiga",
+          "pertanyaan": "Apakah diumumkan surat perjanjian kerjasama Bagian dengan pihak ketiga beserta dokumen pendukung yang dinyatakan terbuka tahun 2025-2026?"
+        },
+        {
+          "nama": "Dokumen peraturan/kebijakan yang dibentuk Bagian",
+          "pertanyaan": "Apakah tersedia dokumen masukan, risalah rapat, rancangan, dan peraturan/keputusan yang ditetapkan oleh Bagian (misal Surat Keputusan Kepala Bagian)?"
+        },
+        {
+          "nama": "Dokumen organisasi dan kepegawaian",
+          "pertanyaan": "Apakah diumumkan pedoman pengelolaan organisasi, uraian tugas, serta profil lengkap pegawai di lingkungan Bagian?"
+        },
+        {
+          "nama": "Surat menyurat pimpinan Bagian",
+          "pertanyaan": "Apakah tersedia contoh surat menyurat pimpinan Bagian dalam rangka pelaksanaan tugas tahun 2025-2026 (dengan redaksi yang tidak melanggar pengecualian)?"
+        }
+      ]
+    },
+    {
+      "tag": "PENGEMBANGAN WEBSITE",
+      "items": [
+        {
+          "nama": "Profil PPID Pelaksana Bagian pada website",
+          "pertanyaan": "Apakah website resmi Sekretariat Daerah atau website Bagian memuat profil PPID Pelaksana (gambaran pembentukan, visi-misi, struktur, tugas dan tanggung jawab)?"
+        },
+        {
+          "nama": "SOP layanan informasi publik",
+          "pertanyaan": "Apakah tersedia dan diumumkan SOP Permintaan Informasi, SOP Keberatan, SOP Uji Konsekuensi, SOP Pendokumentasian, dan SOP Pemutakhiran DIP?"
+        },
+        {
+          "nama": "Menu Informasi Berkala dan Informasi Setiap Saat",
+          "pertanyaan": "Apakah website menyediakan menu khusus yang memuat jenis-jenis Informasi Berkala dan Informasi Tersedia Setiap Saat?"
+        },
+        {
+          "nama": "Layanan permohonan informasi online",
+          "pertanyaan": "Apakah website menyediakan layanan permohonan informasi secara online (bukan hanya formulir unduhan) dan layanan keberatan online?"
+        },
+        {
+          "nama": "Keterhubungan dengan PPID Utama",
+          "pertanyaan": "Apakah website Bagian menyediakan tautan/akses ke website PPID Utama Kabupaten Bekasi dan aplikasi PPID Menyala?"
+        },
+        {
+          "nama": "Ketersediaan aplikasi mobile/SPBE",
+          "pertanyaan": "Apakah Bagian memanfaatkan aplikasi SPBE atau layanan berbasis mobile yang mendukung keterbukaan informasi publik?"
+        },
+        {
+          "nama": "Media sosial aktif",
+          "pertanyaan": "Apakah akun media sosial resmi Sekretariat Daerah (Instagram, Facebook, Twitter) aktif menginformasikan program strategis, realisasi anggaran, dan layanan publik?"
+        }
+      ]
+    },
+    {
+      "tag": "PENGADAAN BARANG DAN JASA",
+      "items": [
+        {
+          "nama": "Rencana Umum Pengadaan (RUP)",
+          "pertanyaan": "Apakah Bagian pada Sekretariat Daerah mengumumkan RUP tahun 2026 melalui SIRUP atau aplikasi sejenis?"
+        },
+        {
+          "nama": "Nama paket dan pagu tertinggi dalam RUP",
+          "pertanyaan": "Sebutkan 2 paket pengadaan dengan pagu tertinggi yang direncanakan Bagian tahun 2026 beserta nama paket dan nilainya."
+        },
+        {
+          "nama": "Pelelangan di LPSE",
+          "pertanyaan": "Apakah Bagian memiliki paket pekerjaan yang dilelang melalui LPSE tahun 2026? Sebutkan 2 paket (nama dan pagu)."
+        },
+        {
+          "nama": "Dokumen tahap pemilihan (paket selesai lelang)",
+          "pertanyaan": "Untuk 2 paket tertinggi yang selesai pemilihan tahun 2026, apakah diumumkan dokumen: KAK, HPS, Spesifikasi Teknis, Rancangan Kontrak, Lembar Data Kualifikasi, Berita Acara Penetapan Penyedia, SPPBJ?"
+        },
+        {
+          "nama": "Dokumen tahap pelaksanaan (paket selesai serah terima)",
+          "pertanyaan": "Untuk 2 paket yang telah selesai pelaksanaan tahun 2026, apakah diumumkan: Kontrak bertandatangan, Ringkasan Kontrak, SPMK, Surat Jaminan (Pelaksanaan, Uang Muka, Pemeliharaan), Surat Tagihan, SPM, Laporan Pelaksanaan, BA Pemeriksaan Hasil Pekerjaan?"
+        },
+        {
+          "nama": "Dokumen studi kelayakan/AMDAL",
+          "pertanyaan": "Apabila paket pekerjaan mensyaratkan dokumen lingkungan, apakah dokumen tersebut diumumkan (atau dinyatakan tidak relevan)?"
+        },
+        {
+          "nama": "Sanggah dan sanggah banding",
+          "pertanyaan": "Apabila ada proses sanggah, apakah Berita Acara Sanggah dan Sanggah Banding diumumkan?"
+        }
+      ]
+    },
+    {
+      "tag": "KELEMBAGAAN",
+      "items": [
+        {
+          "nama": "SK Penetapan PPID Pelaksana",
+          "pertanyaan": "Apakah tersedia SK Kepala Sekretariat Daerah yang menetapkan PPID Pelaksana di lingkungan Bagian (terbaru tahun 2026)?"
+        },
+        {
+          "nama": "Arah kebijakan pelayanan informasi",
+          "pertanyaan": "Apakah PPID Pelaksana Bagian menetapkan arah kebijakan pelayanan informasi publik yang tertuang dalam dokumen resmi (misal Surat Edaran atau SOP)?"
+        },
+        {
+          "nama": "Strategi pembinaan dan monitoring",
+          "pertanyaan": "Apakah PPID Pelaksana Bagian menetapkan strategi pembinaan, pengawasan, evaluasi dan monitoring terhadap petugas pelayanan informasi di lingkungannya?"
+        },
+        {
+          "nama": "Kegiatan bimbingan teknis",
+          "pertanyaan": "Apakah Bagian menyelenggarakan bimtek atau pelatihan terkait keterbukaan informasi bagi pengelola PPID di lingkungan Sekretariat Daerah (minimal 1 kali tahun 2026)?"
+        },
+        {
+          "nama": "Konsolidasi pelaporan",
+          "pertanyaan": "Apakah Bagian melakukan konsolidasi pelaporan pelayanan informasi dari unit-unit di bawah Sekretariat Daerah kepada PPID Utama?"
+        },
+        {
+          "nama": "Koordinasi pendokumentasian",
+          "pertanyaan": "Apakah PPID Pelaksana Bagian mengkoordinasikan pengumpulan dan pendokumentasian dokumen informasi publik dari seluruh unit kerja di lingkungannya?"
+        },
+        {
+          "nama": "Dukungan anggaran",
+          "pertanyaan": "Apakah tersedia anggaran rutin untuk rapat, peningkatan kapasitas PPID, pengembangan fasilitas layanan informasi, serta penyediaan meja/ruang layanan informasi?"
+        },
+        {
+          "nama": "Fasilitas bagi penyandang disabilitas",
+          "pertanyaan": "Apakah Bagian menyediakan fasilitas layanan informasi yang ramah disabilitas (misal akses website, braile, atau pendampingan)?"
+        },
+        {
+          "nama": "Informasi dikecualikan hasil uji konsekuensi",
+          "pertanyaan": "Apakah Bagian memiliki dokumen hasil Uji Konsekuensi untuk informasi dikecualikan terakhir sesuai Perki 1/2021?"
+        },
+        {
+          "nama": "Informasi terbuka dari hasil keberatan/sengketa",
+          "pertanyaan": "Apakah Bagian pernah menghasilkan informasi publik yang dinyatakan terbuka melalui mekanisme keberatan atau sengketa informasi? Jika ya, apakah diumumkan?"
+        }
+      ]
+    }
+  ]
+}

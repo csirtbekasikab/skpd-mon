@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Progress e-Monev KIP Kabupaten Bekasi</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Inter',sans-serif; color:#1e293b; font-size:11px; line-height:1.5; padding:40px; }
+  .cover { text-align:center; padding:80px 40px; page-break-after:always; }
+  .cover h1 { font-size:28px; color:#1e40af; margin-bottom:8px; }
+  .cover h2 { font-size:16px; color:#475569; font-weight:400; margin-bottom:40px; }
+  .cover .meta { color:#64748b; font-size:12px; margin-top:60px; }
+  .cover .badge { display:inline-block; background:linear-gradient(135deg,#3b82f6,#1d4ed8); color:#fff; padding:8px 24px; border-radius:20px; font-size:13px; font-weight:600; }
+  h2 { font-size:16px; color:#1e40af; border-bottom:2px solid #3b82f6; padding-bottom:4px; margin:20px 0 10px; }
+  h3 { font-size:13px; color:#334155; margin:14px 0 6px; }
+  table { width:100%; border-collapse:collapse; margin-bottom:14px; font-size:10.5px; }
+  th { background:#1e40af; color:#fff; padding:6px 8px; text-align:left; font-weight:600; }
+  td { padding:5px 8px; border-bottom:1px solid #e2e8f0; }
+  tr:nth-child(even) { background:#f8fafc; }
+  .status { display:inline-block; padding:2px 8px; border-radius:10px; font-size:9px; font-weight:600; }
+  .done { background:#dcfce7; color:#166534; }
+  .partial { background:#fef9c3; color:#854d0e; }
+  .pending { background:#fee2e2; color:#991b1b; }
+  .progress-bar { background:#e2e8f0; border-radius:6px; height:14px; position:relative; margin:3px 0; }
+  .progress-fill { height:100%; border-radius:6px; background:linear-gradient(90deg,#3b82f6,#1d4ed8); display:flex; align-items:center; justify-content:flex-end; padding-right:6px; color:#fff; font-size:8px; font-weight:700; }
+  .section { page-break-inside:avoid; margin-bottom:10px; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .card { border:1px solid #e2e8f0; border-radius:8px; padding:12px; }
+  .card h4 { font-size:12px; color:#1e40af; margin-bottom:6px; }
+  .card p { font-size:10px; color:#475569; }
+  .card ul { font-size:10px; color:#475569; padding-left:16px; }
+  .card ul li { margin-bottom:2px; }
+  .port-badge { background:#dbeafe; color:#1e40af; padding:1px 6px; border-radius:4px; font-size:9px; font-weight:600; }
+  .footer { text-align:center; color:#94a3b8; font-size:9px; margin-top:30px; border-top:1px solid #e2e8f0; padding-top:8px; }
+  .page-break { page-break-before:always; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div style="font-size:60px;margin-bottom:20px;">📊</div>
+  <h1>e-Monev KIP Kabupaten Bekasi</h1>
+  <h2>Monitoring & Evaluasi Keterbukaan Informasi Publik</h2>
+  <div class="badge">Progress Pekerjaan & Spesifikasi Server</div>
+  <div class="meta">
+    <p>Tanggal: 24 April 2026</p>
+    <p>Versi Dokumen: 1.0</p>
+  </div>
+</div>
+
+<!-- PAGE 2: ARSITEKTUR -->
+<h2>1. Arsitektur Sistem</h2>
+<table>
+  <tr><th>Layer</th><th>Komponen</th><th>Teknologi</th><th>Port</th></tr>
+  <tr><td rowspan="4">Frontend</td><td>Public Frontend</td><td>Next.js 16 + Tailwind CSS 4 + D3.js</td><td><span class="port-badge">:3004</span></td></tr>
+  <tr><td>Admin Frontend</td><td>Next.js 16 + Tailwind CSS 4 + Recharts</td><td><span class="port-badge">:3001</span></td></tr>
+  <tr><td>Penilai Frontend</td><td>Next.js 16 + Tailwind CSS 4</td><td><span class="port-badge">:3002</span></td></tr>
+  <tr><td>Peserta Frontend</td><td>Next.js 16 + Tailwind CSS 4</td><td><span class="port-badge">:3003</span></td></tr>
+  <tr><td rowspan="3">Backend</td><td>REST API</td><td>Laravel 12 + Sanctum 4</td><td><span class="port-badge">:8000</span></td></tr>
+  <tr><td>WebSocket</td><td>Laravel Reverb</td><td><span class="port-badge">:8080</span></td></tr>
+  <tr><td>Queue Worker</td><td>Laravel Queue (database)</td><td>—</td></tr>
+  <tr><td>Data</td><td>Database</td><td>MySQL 8 (UUID)</td><td><span class="port-badge">:3306</span></td></tr>
+</table>
+
+<!-- PROGRESS OVERVIEW -->
+<h2>2. Ringkasan Progress</h2>
+<table>
+  <tr><th>Komponen</th><th style="width:45%">Progress</th><th>%</th></tr>
+  <tr><td>Backend API (Laravel 12)</td><td><div class="progress-bar"><div class="progress-fill" style="width:90%">90%</div></div></td><td>90%</td></tr>
+  <tr><td>Admin Frontend</td><td><div class="progress-bar"><div class="progress-fill" style="width:85%">85%</div></div></td><td>85%</td></tr>
+  <tr><td>Penilai Frontend</td><td><div class="progress-bar"><div class="progress-fill" style="width:80%">80%</div></div></td><td>80%</td></tr>
+  <tr><td>Peserta Frontend</td><td><div class="progress-bar"><div class="progress-fill" style="width:80%">80%</div></div></td><td>80%</td></tr>
+  <tr><td>Public Frontend</td><td><div class="progress-bar"><div class="progress-fill" style="width:50%">50%</div></div></td><td>50%</td></tr>
+  <tr style="font-weight:700;background:#eff6ff"><td>TOTAL KESELURUHAN</td><td><div class="progress-bar"><div class="progress-fill" style="width:77%">77%</div></div></td><td>77%</td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- PAGE 3: DETAIL BACKEND -->
+<h2>3. Detail Progress — Backend API</h2>
+<table>
+  <tr><th>Modul</th><th>Status</th><th>Detail</th></tr>
+  <tr><td>Database Migrations (14 file)</td><td><span class="status done">✅ Done</span></td><td>Users, Perangkat Daerah, Periode, Indikator, SAQ, Verifikasi, Visitasi, Nilai, Supporting Tables, Tokens, Settings, Sliders</td></tr>
+  <tr><td>Models (20 model)</td><td><span class="status done">✅ Done</span></td><td>User, PerangkatDaerah, Periode, Indikator, Saq, SaqAnswer, Verifikasi, Visitasi, VisitasiItem, Nilai, NilaiDetail, BuktiDukung, Klarifikasi, RencanaPerbaikan, ActivityLog, Notification, Setting, Slider, Jadwal, SkDocument</td></tr>
+  <tr><td>Auth (Sanctum)</td><td><span class="status done">✅ Done</span></td><td>Login, Logout, Me, Update Profile, Change Password</td></tr>
+  <tr><td>Admin Controllers (9 file)</td><td><span class="status done">✅ Done</span></td><td>Dashboard, PerangkatDaerah, Periode, Indikator, UserManagement, Jadwal, SkDocument, Laporan, Setting, Slider</td></tr>
+  <tr><td>Penilai Controllers (3 file)</td><td><span class="status done">✅ Done</span></td><td>Verifikasi, Visitasi, Penilaian</td></tr>
+  <tr><td>Peserta Controllers (6 file)</td><td><span class="status done">✅ Done</span></td><td>Dashboard, SAQ, BuktiDukung, Klarifikasi, HasilEvaluasi, RencanaPerbaikan</td></tr>
+  <tr><td>Public API & Registration</td><td><span class="status done">✅ Done</span></td><td>Settings, Sliders, Ranking, Stats, Register</td></tr>
+  <tr><td>WebSocket (Reverb)</td><td><span class="status partial">⚠️ Config</span></td><td>Konfigurasi selesai, broadcast channel perlu dikembangkan</td></tr>
+  <tr><td>Email Notification</td><td><span class="status pending">❌ Pending</span></td><td>Mailer masih mode log, belum SMTP production</td></tr>
+</table>
+
+<!-- DETAIL FRONTEND -->
+<h2>4. Detail Progress — Frontend</h2>
+<h3>4.1 Admin Frontend <span class="port-badge">:3001</span> — 15 Halaman</h3>
+<table>
+  <tr><th>Halaman</th><th>Status</th><th>Halaman</th><th>Status</th></tr>
+  <tr><td>Login</td><td><span class="status done">✅</span></td><td>Dashboard</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>Perangkat Daerah</td><td><span class="status done">✅</span></td><td>Kategori Badan</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>Periode</td><td><span class="status done">✅</span></td><td>Indikator</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>User Management</td><td><span class="status done">✅</span></td><td>Jadwal</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>SK Document</td><td><span class="status done">✅</span></td><td>Monitoring</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>Verifikasi</td><td><span class="status done">✅</span></td><td>Visitasi</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>Penilaian</td><td><span class="status done">✅</span></td><td>Laporan</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>Pengaturan</td><td><span class="status done">✅</span></td><td colspan="2">Components: Modal, Toast, Pagination, Notification</td></tr>
+</table>
+
+<h3>4.2 Penilai Frontend <span class="port-badge">:3002</span> — 8 Halaman</h3>
+<table>
+  <tr><th>Halaman</th><th>Status</th><th>Halaman</th><th>Status</th></tr>
+  <tr><td>Login</td><td><span class="status done">✅</span></td><td>Dashboard</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>Verifikasi (List)</td><td><span class="status done">✅</span></td><td>Verifikasi (Detail)</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>Visitasi (List)</td><td><span class="status done">✅</span></td><td>Visitasi (Detail)</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>Penilaian (List)</td><td><span class="status done">✅</span></td><td>Penilaian (Detail)</td><td><span class="status done">✅</span></td></tr>
+</table>
+
+<h3>4.3 Peserta Frontend <span class="port-badge">:3003</span> — 7 Halaman</h3>
+<table>
+  <tr><th>Halaman</th><th>Status</th><th>Halaman</th><th>Status</th></tr>
+  <tr><td>Login</td><td><span class="status done">✅</span></td><td>Register</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>Dashboard</td><td><span class="status done">✅</span></td><td>SAQ (Pengisian)</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>Klarifikasi</td><td><span class="status done">✅</span></td><td>Hasil Evaluasi</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>Rencana Perbaikan</td><td><span class="status done">✅</span></td><td></td><td></td></tr>
+</table>
+
+<h3>4.4 Public Frontend <span class="port-badge">:3004</span> — 2 Halaman</h3>
+<table>
+  <tr><th>Halaman</th><th>Status</th><th>Halaman</th><th>Status</th></tr>
+  <tr><td>Landing Page</td><td><span class="status done">✅</span></td><td>Peta Keterbukaan (D3.js)</td><td><span class="status done">✅</span></td></tr>
+  <tr><td>Ranking Detail</td><td><span class="status pending">❌</span></td><td>Statistik Detail</td><td><span class="status pending">❌</span></td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<!-- PAGE 4: KEGUNAAN -->
+<h2>5. Kegunaan Setiap Komponen</h2>
+<div class="grid2">
+  <div class="card">
+    <h4>⚙️ Backend (Laravel 12 API) — :8000</h4>
+    <p><b>Peran:</b> Otak sistem — mengelola seluruh data, autentikasi, otorisasi, dan logika bisnis.</p>
+    <ul>
+      <li>Autentikasi token-based (Sanctum) & role-based access</li>
+      <li>Master data: Perangkat Daerah (6 kategori), Periode, Indikator</li>
+      <li>Alur SAQ: pengisian, upload bukti dukung, submit</li>
+      <li>Verifikasi dokumen & kirim klarifikasi</li>
+      <li>Visitasi lapangan & pencatatan hasil</li>
+      <li>Penilaian skor per indikator & kategorisasi</li>
+      <li>Laporan, ranking & rekomendasi perbaikan</li>
+      <li>Notifikasi internal & WebSocket real-time</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h4>👨‍💼 Admin Frontend — :3001</h4>
+    <p><b>Peran:</b> Dashboard pengelola untuk Admin Komisi Informasi.</p>
+    <ul>
+      <li>Dashboard statistik: total PD, SAQ masuk, progres</li>
+      <li>CRUD Perangkat Daerah, Periode, Indikator, User</li>
+      <li>Atur jadwal tahapan evaluasi</li>
+      <li>Upload SK & dokumen pedoman resmi</li>
+      <li>Monitoring real-time pengisian SAQ</li>
+      <li>Override: verifikasi, visitasi, penilaian</li>
+      <li>Laporan ranking & summary</li>
+      <li>Pengaturan sistem & slider landing page</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h4>📋 Penilai Frontend — :3002</h4>
+    <p><b>Peran:</b> Dashboard Tim Penilai untuk evaluasi dokumen & visitasi.</p>
+    <ul>
+      <li>Dashboard tugas: SAQ pending, visitasi, total dinilai</li>
+      <li>Verifikasi kelengkapan SAQ & bukti dukung</li>
+      <li>Validasi per pertanyaan (Valid / Tidak Valid)</li>
+      <li>Kirim klarifikasi jika dokumen kurang</li>
+      <li>Kelola & catat hasil visitasi lapangan</li>
+      <li>Beri skor per indikator & kategorisasi</li>
+      <li>Publikasi hasil evaluasi ke peserta</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h4>✍️ Peserta Frontend — :3003</h4>
+    <p><b>Peran:</b> Portal PPID Pelaksana (Perangkat Daerah).</p>
+    <ul>
+      <li>Registrasi mandiri & pilih Perangkat Daerah</li>
+      <li>Dashboard: status SAQ, progres, notifikasi</li>
+      <li>Pengisian SAQ: input URL, upload file bukti</li>
+      <li>Simpan draft & submit final</li>
+      <li>Terima & jawab klarifikasi dari penilai</li>
+      <li>Lihat hasil evaluasi & skor per indikator</li>
+      <li>Susun rencana perbaikan tindak lanjut</li>
+    </ul>
+  </div>
+</div>
+<div class="card" style="margin-top:12px;">
+  <h4>🏠 Public Frontend — :3004</h4>
+  <p><b>Peran:</b> Landing page publik — informasi keterbukaan informasi untuk masyarakat umum.</p>
+  <ul style="columns:2">
+    <li>Landing page informasi e-Monev KIP</li>
+    <li>Peta Keterbukaan interaktif (D3.js + TopoJSON)</li>
+    <li>Ranking publik Perangkat Daerah</li>
+    <li>Statistik kepatuhan KIP</li>
+    <li>Slider/banner pengumuman resmi</li>
+    <li>Visualisasi warna berdasarkan kategori wilayah</li>
+  </ul>
+</div>
+
+<div class="page-break"></div>
+
+<!-- PAGE 5: SPEK SERVER -->
+<h2>6. Spesifikasi Server (Rekomendasi Production)</h2>
+<h3>Opsi 1 — VPS Single Server (Budget)</h3>
+<table>
+  <tr><th>Komponen</th><th>Spesifikasi</th></tr>
+  <tr><td>CPU</td><td>4 vCPU (Intel Xeon / AMD EPYC)</td></tr>
+  <tr><td>RAM</td><td>8 GB DDR4</td></tr>
+  <tr><td>Storage</td><td>80 GB NVMe SSD</td></tr>
+  <tr><td>Bandwidth</td><td>1 Gbps Unmetered / min 2 TB/bulan</td></tr>
+  <tr><td>OS</td><td>Ubuntu 24.04 LTS</td></tr>
+  <tr><td>Estimasi Biaya</td><td><b>Rp 300.000 – 500.000/bulan</b></td></tr>
+</table>
+
+<h3>Opsi 2 — VPS Premium (Rekomendasi)</h3>
+<table>
+  <tr><th>Komponen</th><th>Spesifikasi</th></tr>
+  <tr><td>CPU</td><td>8 vCPU</td></tr>
+  <tr><td>RAM</td><td>16 GB DDR4</td></tr>
+  <tr><td>Storage</td><td>160 GB NVMe SSD</td></tr>
+  <tr><td>Bandwidth</td><td>1 Gbps Unmetered</td></tr>
+  <tr><td>OS</td><td>Ubuntu 24.04 LTS</td></tr>
+  <tr><td>Tambahan</td><td>Redis (cache), Supervisor (queue & reverb)</td></tr>
+  <tr><td>Estimasi Biaya</td><td><b>Rp 600.000 – 1.000.000/bulan</b></td></tr>
+</table>
+
+<h3>Domain Mapping (Nginx Reverse Proxy)</h3>
+<table>
+  <tr><th>Domain / Subdomain</th><th>Port</th><th>Service</th></tr>
+  <tr><td>emonev.bekasikab.go.id</td><td>:3004</td><td>Public Frontend</td></tr>
+  <tr><td>admin.emonev.bekasikab.go.id</td><td>:3001</td><td>Admin Frontend</td></tr>
+  <tr><td>penilai.emonev.bekasikab.go.id</td><td>:3002</td><td>Penilai Frontend</td></tr>
+  <tr><td>peserta.emonev.bekasikab.go.id</td><td>:3003</td><td>Peserta Frontend</td></tr>
+  <tr><td>api.emonev.bekasikab.go.id</td><td>:8000</td><td>Backend Laravel API</td></tr>
+  <tr><td>ws.emonev.bekasikab.go.id</td><td>:8080</td><td>Laravel Reverb WebSocket</td></tr>
+</table>
+
+<h3>Software Stack</h3>
+<table>
+  <tr><th>Layer</th><th>Technology</th><th>Version</th></tr>
+  <tr><td>Reverse Proxy</td><td>Nginx</td><td>latest</td></tr>
+  <tr><td>Backend Runtime</td><td>PHP-FPM</td><td>8.2+</td></tr>
+  <tr><td>Backend Framework</td><td>Laravel</td><td>12.x</td></tr>
+  <tr><td>Auth</td><td>Laravel Sanctum</td><td>4.x</td></tr>
+  <tr><td>WebSocket</td><td>Laravel Reverb</td><td>1.10+</td></tr>
+  <tr><td>Frontend Runtime</td><td>Node.js</td><td>20 LTS</td></tr>
+  <tr><td>Frontend Framework</td><td>Next.js</td><td>16.x</td></tr>
+  <tr><td>Styling</td><td>Tailwind CSS</td><td>4.x</td></tr>
+  <tr><td>Database</td><td>MySQL</td><td>8.0+</td></tr>
+  <tr><td>Cache (opsional)</td><td>Redis</td><td>7.x</td></tr>
+  <tr><td>Process Manager</td><td>Supervisor</td><td>latest</td></tr>
+  <tr><td>SSL</td><td>Let's Encrypt</td><td>Certbot</td></tr>
+</table>
+
+<!-- PAGE 6: TODO -->
+<h2>7. Pekerjaan Tersisa (TODO)</h2>
+<table>
+  <tr><th>Prioritas</th><th>Item</th><th>Keterangan</th></tr>
+  <tr><td><span class="status pending" style="background:#fee2e2;color:#991b1b">Tinggi</span></td><td>API Proxy Config</td><td>Tambahkan rewrites di next.config.ts untuk penilai, peserta, public frontend</td></tr>
+  <tr><td><span class="status pending" style="background:#fee2e2;color:#991b1b">Tinggi</span></td><td>WebSocket Integration</td><td>Integrasi Laravel Reverb di semua frontend</td></tr>
+  <tr><td><span class="status pending" style="background:#fee2e2;color:#991b1b">Tinggi</span></td><td>Public Frontend</td><td>Halaman ranking detail, statistik, info periode</td></tr>
+  <tr><td><span class="status pending" style="background:#fee2e2;color:#991b1b">Tinggi</span></td><td>Email SMTP</td><td>Konfigurasi SMTP production</td></tr>
+  <tr><td><span class="status partial">Sedang</span></td><td>Testing</td><td>Unit test & integration test API</td></tr>
+  <tr><td><span class="status partial">Sedang</span></td><td>Export PDF/Excel</td><td>Laporan ranking bisa di-download</td></tr>
+  <tr><td><span class="status partial">Sedang</span></td><td>Activity Log UI</td><td>Tampilkan log aktivitas di admin</td></tr>
+  <tr><td><span class="status done">Rendah</span></td><td>API Documentation</td><td>Setup Swagger/Scribe</td></tr>
+  <tr><td><span class="status done">Rendah</span></td><td>CI/CD Pipeline</td><td>Auto-deploy ke production</td></tr>
+  <tr><td><span class="status done">Rendah</span></td><td>Backup Strategy</td><td>Automated MySQL backup</td></tr>
+</table>
+
+<div class="footer">
+  <p>📄 Dokumen ini dibuat secara otomatis — e-Monev KIP Kabupaten Bekasi © 2026</p>
+</div>
+
+</body>
+</html>

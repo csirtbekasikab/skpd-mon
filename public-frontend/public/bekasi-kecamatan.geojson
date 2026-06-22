@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type":"Feature","properties":{"kecamatan":"Muaragembong","kode":"MRG"},"geometry":{"type":"Polygon","coordinates":[[[106.95,-6.01],[107.02,-6.01],[107.05,-6.05],[107.02,-6.08],[106.95,-6.07],[106.92,-6.04],[106.95,-6.01]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Babelan","kode":"BBL"},"geometry":{"type":"Polygon","coordinates":[[[106.95,-6.07],[107.02,-6.08],[107.02,-6.12],[106.97,-6.13],[106.93,-6.12],[106.92,-6.08],[106.95,-6.07]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Tarumajaya","kode":"TRJ"},"geometry":{"type":"Polygon","coordinates":[[[106.87,-6.04],[106.92,-6.04],[106.93,-6.08],[106.92,-6.12],[106.87,-6.11],[106.85,-6.07],[106.87,-6.04]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Tambun Utara","kode":"TBU"},"geometry":{"type":"Polygon","coordinates":[[[106.93,-6.12],[106.97,-6.13],[106.99,-6.17],[106.96,-6.19],[106.91,-6.18],[106.89,-6.15],[106.93,-6.12]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Bekasi","kode":"BKS"},"geometry":{"type":"Polygon","coordinates":[[[106.87,-6.11],[106.92,-6.12],[106.91,-6.18],[106.88,-6.19],[106.84,-6.17],[106.84,-6.13],[106.87,-6.11]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Sukawangi","kode":"SKW"},"geometry":{"type":"Polygon","coordinates":[[[107.02,-6.12],[107.08,-6.11],[107.10,-6.15],[107.07,-6.18],[107.02,-6.17],[106.99,-6.14],[107.02,-6.12]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Tambun Selatan","kode":"TBS"},"geometry":{"type":"Polygon","coordinates":[[[106.89,-6.18],[106.96,-6.19],[106.97,-6.23],[106.94,-6.25],[106.89,-6.24],[106.87,-6.21],[106.89,-6.18]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Cibitung","kode":"CBT"},"geometry":{"type":"Polygon","coordinates":[[[106.96,-6.19],[106.99,-6.17],[107.03,-6.18],[107.04,-6.22],[107.01,-6.25],[106.97,-6.24],[106.96,-6.19]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Sukakarya","kode":"SKK"},"geometry":{"type":"Polygon","coordinates":[[[107.07,-6.13],[107.13,-6.12],[107.15,-6.16],[107.12,-6.19],[107.07,-6.18],[107.06,-6.15],[107.07,-6.13]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Cabangbungin","kode":"CBB"},"geometry":{"type":"Polygon","coordinates":[[[107.13,-6.08],[107.19,-6.07],[107.21,-6.11],[107.19,-6.15],[107.13,-6.14],[107.11,-6.11],[107.13,-6.08]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Pebayuran","kode":"PBR"},"geometry":{"type":"Polygon","coordinates":[[[107.12,-6.17],[107.19,-6.15],[107.22,-6.19],[107.20,-6.23],[107.15,-6.24],[107.12,-6.21],[107.12,-6.17]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Karangbahagia","kode":"KBH"},"geometry":{"type":"Polygon","coordinates":[[[107.04,-6.18],[107.07,-6.18],[107.12,-6.19],[107.12,-6.23],[107.08,-6.25],[107.04,-6.23],[107.04,-6.18]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Cikarang Utara","kode":"CKU"},"geometry":{"type":"Polygon","coordinates":[[[107.04,-6.23],[107.08,-6.25],[107.12,-6.24],[107.13,-6.28],[107.09,-6.30],[107.04,-6.28],[107.04,-6.23]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Cikarang Barat","kode":"CKB"},"geometry":{"type":"Polygon","coordinates":[[[106.97,-6.24],[107.01,-6.25],[107.04,-6.25],[107.04,-6.30],[107.00,-6.32],[106.96,-6.30],[106.97,-6.24]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Setu","kode":"STU"},"geometry":{"type":"Polygon","coordinates":[[[106.94,-6.25],[106.97,-6.24],[106.96,-6.30],[106.94,-6.33],[106.90,-6.32],[106.89,-6.28],[106.94,-6.25]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Cikarang Pusat","kode":"CKP"},"geometry":{"type":"Polygon","coordinates":[[[107.04,-6.28],[107.09,-6.30],[107.10,-6.34],[107.07,-6.37],[107.03,-6.36],[107.01,-6.32],[107.04,-6.28]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Kedungwaringin","kode":"KDW"},"geometry":{"type":"Polygon","coordinates":[[[107.13,-6.24],[107.15,-6.24],[107.20,-6.25],[107.21,-6.30],[107.17,-6.32],[107.13,-6.30],[107.13,-6.24]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Cikarang Timur","kode":"CKT"},"geometry":{"type":"Polygon","coordinates":[[[107.10,-6.30],[107.13,-6.30],[107.17,-6.32],[107.17,-6.36],[107.13,-6.38],[107.10,-6.35],[107.10,-6.30]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Sukatani","kode":"SKT"},"geometry":{"type":"Polygon","coordinates":[[[107.17,-6.32],[107.21,-6.30],[107.24,-6.34],[107.22,-6.38],[107.18,-6.39],[107.17,-6.36],[107.17,-6.32]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Cikarang Selatan","kode":"CKS"},"geometry":{"type":"Polygon","coordinates":[[[107.03,-6.36],[107.07,-6.37],[107.10,-6.38],[107.09,-6.42],[107.05,-6.44],[107.01,-6.41],[107.03,-6.36]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Serang Baru","kode":"SRB"},"geometry":{"type":"Polygon","coordinates":[[[106.90,-6.32],[106.94,-6.33],[106.97,-6.35],[106.96,-6.40],[106.92,-6.42],[106.89,-6.38],[106.90,-6.32]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Cibarusah","kode":"CBR"},"geometry":{"type":"Polygon","coordinates":[[[106.96,-6.37],[107.01,-6.38],[107.03,-6.42],[107.00,-6.46],[106.96,-6.45],[106.94,-6.41],[106.96,-6.37]]]}},
+    {"type":"Feature","properties":{"kecamatan":"Bojongmangu","kode":"BJM"},"geometry":{"type":"Polygon","coordinates":[[[106.89,-6.38],[106.92,-6.42],[106.96,-6.44],[106.95,-6.49],[106.90,-6.50],[106.87,-6.45],[106.89,-6.38]]]}}
+  ]
+}
